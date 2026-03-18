@@ -1,0 +1,5 @@
+{
+  "name": "BibliaLingo",
+  "description": "Una app para memorizar versículos bíblicos diariamente, estilo Duolingo.",
+  "requestFramePermissions": []
+}
